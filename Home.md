@@ -10,3 +10,5 @@ Welcome to the Outrek wiki!
 [kitt.lewagon.com/db/28093](https://kitt.lewagon.com/db/28093)
 * Notion moodboard 
 [notion.so/517-Outrek](https://www.notion.so/517-Outrek-e308cecbc56743a2ac2916b1c0215e1c)
+* Flow chart
+[whimsical.com/outrek-ApcmSBncWESh2tySYQbL99](https://whimsical.com/outrek-ApcmSBncWESh2tySYQbL99)
