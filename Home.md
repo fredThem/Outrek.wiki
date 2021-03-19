@@ -1,0 +1,12 @@
+Welcome to the Outrek wiki!
+
+# Roadmap 
+
+## Preperation
+
+* User stories
+[docs.google.com/spreadsheets](https://docs.google.com/spreadsheets/d/1KHT8PHV36ko8vkuS9Nciia-Xvnu5QlBk34zRHQ6V8Wo/edit#gid=0)
+* Database Schema
+[kitt.lewagon.com/db/28093](https://kitt.lewagon.com/db/28093)
+* Notion moodboard 
+[notion.so/517-Outrek](https://www.notion.so/517-Outrek-e308cecbc56743a2ac2916b1c0215e1c)
