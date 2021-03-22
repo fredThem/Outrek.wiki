@@ -12,3 +12,5 @@ Welcome to the Outrek wiki!
 [notion.so/517-Outrek](https://www.notion.so/517-Outrek-e308cecbc56743a2ac2916b1c0215e1c)
 * Flow chart
 [whimsical.com/outrek-ApcmSBncWESh2tySYQbL99](https://whimsical.com/outrek-ApcmSBncWESh2tySYQbL99)
+* Interface design and prototype
+[Figma(Outrek UI)](https://www.figma.com/file/HhufB59PCzSJTf4lGB9IP4/Outrek-UI?node-id=1%3A3571)
