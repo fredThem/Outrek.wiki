@@ -14,3 +14,7 @@ Welcome to the Outrek wiki!
 [whimsical.com/outrek-ApcmSBncWESh2tySYQbL99](https://whimsical.com/outrek-ApcmSBncWESh2tySYQbL99)
 * Interface design and prototype
 [Figma(Outrek UI)](https://www.figma.com/file/HhufB59PCzSJTf4lGB9IP4/Outrek-UI?node-id=1%3A3571)
+
+***
+
+* presentation [demo script](https://docs.google.com/document/d/1wTY0qKwRTHa2naypedox6r7qmAo87-tVVuJZUn8eBjA/edit?ts=60627aca)
